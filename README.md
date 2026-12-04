@@ -13,6 +13,12 @@ The manifest speaks MyPaste plugin protocol v3. Installation, capability mediati
 - `mypaste.plugin.json`: package identity and capability declaration.
 - `run.sh`, `src/`, `panel.html`, or `run`: package implementation.
 
+## 致谢
+
+格式化调用本机的 gofmt（Go，BSD-3-Clause）：https://pkg.go.dev/cmd/gofmt 。gofmt 不随扩展分发，由你本机安装的 Go 工具链提供。
+
+进程、数据访问与剪贴板由 MyPaste 宿主提供：https://github.com/mypaste 。
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
